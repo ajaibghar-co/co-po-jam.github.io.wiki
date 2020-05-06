@@ -1,4 +1,4 @@
-_Can poetry be more than written word? Can it create representations of itself? Can it convey the same expressions and ideas without using sentences of what humans recognize as language?_
+_Can poetry be more than written word? Can it come alive? Can it convey the same expressions and ideas without using sentences of what humans recognize as language?_
 
 _It can, if a poem is also a program._
 
