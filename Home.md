@@ -8,7 +8,7 @@ _It can, if a poem is also a program._
 
 The **first CO-PO-JAM scheduled for 15-MAY-2020**, will be an open-to-all digital event featuring some jedi-level code poets and their work in a performance format.
 
-**CALL FOR CODE POETS**
+### **CALL FOR CODE POETS**
 * IF you are fluent in a computer programming language.
 * IF you are into poetry or creative computation.
 * IF you believe in the creative and artistic potential of technology.
@@ -21,17 +21,17 @@ The **first CO-PO-JAM scheduled for 15-MAY-2020**, will be an open-to-all digita
 * Must compile. Must run.
 * Possibilities (∞) : Poetry in Spoken Code, Interactive Code Poetry, Code Poem with Speech Synthesis, Cyborg Poetry, Visual Poetry...
 
-**SUPPORT THE MOVEMENT / JOIN THE CULT**
+### **SUPPORT THE MOVEMENT / JOIN THE CULT**
 * IF you are a digital native
 * IF you are an explorer
 * IF you believe in technology and experimentation
 * Whether you are a nerd, closet nerd or not nerd at all
-* Join us to witness India's first Code Poetry Jam on 15-MAY-2020 (Event link to-be-updated here)
+* Join us to **witness India's first Code Poetry Jam on 15-MAY-2020** (Event link to-be-updated here)
 * This isn't hipster. This is pre-hipster. 
 
-**GET INVOLVED**
-* Join the band of code poets for COPOJAM - [Fill Form](https://docs.google.com/forms/d/e/1FAIpQLSfF4GHvm4Ub2o0Jz4tIt0DP3a96nqmaqmcvgxVmpkPhUI_2TA/viewform)
-* Join the community of creators for ongoing experiments/collabs - [Join Facebook Group "Dra.ft(ing)"](https://www.facebook.com/groups/draftingdraft)
-* Attend the first COPOJAM on 15-MAY-2020 (Open Online Event) - Event Link (to-be-updated here)
-* Be updated - Follow us on [Facebook](https://www.facebook.com/houseofoddities) or [Instagram](https://www.instagram.com/ajaibghar.co/)
-* Say 'Hi!' or ask a question - [Contact us](https://www.ajaibghar.com/contact-us)
+### **GET INVOLVED**
+* **Join** the band of code poets for COPOJAM - [Fill Form](https://docs.google.com/forms/d/e/1FAIpQLSfF4GHvm4Ub2o0Jz4tIt0DP3a96nqmaqmcvgxVmpkPhUI_2TA/viewform)
+* **Join** the community of creators for ongoing experiments/collabs - [Join Facebook Group "Dra.ft(ing)"](https://www.facebook.com/groups/draftingdraft)
+* **Attend** the first COPOJAM on 15-MAY-2020 (Open Online Event) - Event Link (to-be-updated here)
+* **Be updated** - Follow us on [Facebook](https://www.facebook.com/houseofoddities) or [Instagram](https://www.instagram.com/ajaibghar.co/)
+* **Say 'Hi!'** or ask a question - [Contact us](https://www.ajaibghar.com/contact-us)
