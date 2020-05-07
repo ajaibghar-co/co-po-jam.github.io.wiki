@@ -21,7 +21,7 @@ The **first CO-PO-JAM scheduled for 15-MAY-2020**, will be an open-to-all digita
 * Must compile. Must run.
 * Possibilities (∞) : [Poetry in Spoken Code](https://www.facebook.com/photo?fbid=1547262195440454&set=a.152444828255538), [Interactive Code Poetry](https://lovebits.bilebile.net/), [Code Poem with Speech Synthesis](https://www.youtube.com/watch?v=_ZpXLkFz5mQ), [Cyborg Poetry](https://editor.p5js.org/ambikajo/full/4_0lxhiSA), [Visual Poetry](http://code-poetry.com/home)...
 
-### **SUPPORT THE MOVEMENT / JOIN THE CULT**
+### **SUPPORT THE MOVEMENT**
 * IF you are a digital native
 * IF you are an explorer
 * IF you believe in technology and experimentation
